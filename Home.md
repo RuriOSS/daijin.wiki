@@ -18,7 +18,7 @@ ${SIZE}:镜像文件大小，单位为Gb
 ${URL}:rootfs下载链接   
 ```
 ## 配置：
-#### 配置文件位于      
+#### 配置文件位置：      
 ```shell
 /data/data/com.termux/files/usr/etc/container.conf
 ```
