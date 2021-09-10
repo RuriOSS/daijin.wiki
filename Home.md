@@ -12,7 +12,12 @@ ${OUTPUT}:[y/n]是否启用输出
 ${SLEEP}:[y/n]是否启用停顿      
 ${LOOP}:镜像文件对应的loop文件，此变量为脚本自动创建      
 ```
-### 配置：
+### container-configure中的特殊变量：      
+```shell
+${SIZE}:镜像文件大小，单位为Gb      
+${URL}:rootfs下载链接   
+```
+## 配置：
 #### 配置文件位于      
 ```shell
 /data/data/com.termux/files/usr/etc/container.conf
@@ -34,11 +39,6 @@ ${SLEEP}=y
 主机名为Moe-hacker 
 启用脚本输出 
 启用停顿
-```
-### container-configure中的特殊变量：      
-```shell
-${SIZE}:镜像文件大小，单位为Gb      
-${URL}:rootfs下载链接   
 ```
 # 脚本结构：      
 ```shell
