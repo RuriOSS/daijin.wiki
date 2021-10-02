@@ -13,5 +13,6 @@ termux-container
 ├── LICENSE #许可证
 ├── old #存放之前的老版本
 │   └── container #老版本的脚本，多合一，输出为彩色而非蓝色，没有赛博朋克特效，但核心部分相同
-└── README.md #github的readme文档
+├── README-ZH.md #中文文档
+└── README.md #github的readme文档(英文)
 ```
